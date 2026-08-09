@@ -1,0 +1,13 @@
+train: ../train
+val: ../valid
+test: ../test
+
+nc: 2
+names: ['Limite_I', 'Limite_S']
+
+roboflow:
+  workspace: crisantemo
+  project: pluviometro_dtr
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/crisantemo/pluviometro_dtr/dataset/3
